@@ -1,1 +1,671 @@
-[]
+[
+  {
+    "id": "std-1796824091433-dq12j",
+    "name": "Siya",
+    "rollNo": "1",
+    "standard": "1",
+    "language": "en",
+    "avatar": "🦁",
+    "xp": 50,
+    "badges": [
+      "Welcome Explorer 🌟"
+    ],
+    "learnCompleted": false,
+    "gameScores": {
+      "numeracy": {
+        "stars": 0,
+        "bestScore": 0,
+        "gamesPlayed": 0,
+        "accuracy": 0
+      },
+      "addition": {
+        "stars": 0,
+        "bestScore": 0,
+        "gamesPlayed": 0,
+        "accuracy": 0
+      },
+      "subtraction": {
+        "stars": 0,
+        "bestScore": 0,
+        "gamesPlayed": 0,
+        "accuracy": 0
+      },
+      "multiplication": {
+        "stars": 0,
+        "bestScore": 0,
+        "gamesPlayed": 0,
+        "accuracy": 0
+      },
+      "division": {
+        "stars": 0,
+        "bestScore": 0,
+        "gamesPlayed": 0,
+        "accuracy": 0
+      }
+    },
+    "evaluationCompleted": false,
+    "updatedAt": "2026-12-10T10:36:35.312Z"
+  },
+  {
+    "id": "std-1796887711410-4ect6",
+    "name": "Hirva",
+    "rollNo": "3",
+    "standard": "1",
+    "language": "en",
+    "avatar": "🦁",
+    "xp": 437,
+    "badges": [
+      "Welcome Explorer 🌟",
+      "Fast Learner 📚",
+      "NUMERACY Champ ⭐",
+      "ADDITION Champ ⭐",
+      "SUBTRACTION Champ ⭐",
+      "NIPUN Evaluated 🎓"
+    ],
+    "learnCompleted": true,
+    "gameScores": {
+      "numeracy": {
+        "stars": 3,
+        "bestScore": 140,
+        "gamesPlayed": 1,
+        "accuracy": 100
+      },
+      "addition": {
+        "stars": 2,
+        "bestScore": 140,
+        "gamesPlayed": 1,
+        "accuracy": 70
+      },
+      "subtraction": {
+        "stars": 3,
+        "bestScore": 140,
+        "gamesPlayed": 1,
+        "accuracy": 100
+      },
+      "multiplication": {
+        "stars": 0,
+        "bestScore": 0,
+        "gamesPlayed": 0,
+        "accuracy": 0
+      },
+      "division": {
+        "stars": 0,
+        "bestScore": 0,
+        "gamesPlayed": 0,
+        "accuracy": 0
+      }
+    },
+    "evaluationCompleted": true,
+    "updatedAt": "2026-12-11T08:00:39.451Z",
+    "learnQuizScores": {
+      "c1-l2": {
+        "correct": 1,
+        "total": 1,
+        "percentage": 100
+      },
+      "c1-l1": {
+        "correct": 0,
+        "total": 1,
+        "percentage": 0
+      }
+    },
+    "learnQuizScore": 50,
+    "evaluationResult": {
+      "totalQuestions": 30,
+      "marks": 1,
+      "correct": 1,
+      "incorrect": 29,
+      "accuracy": 3.3,
+      "grade": "D",
+      "category": "UDAYMAN",
+      "date": "2026-12-10",
+      "certificateId": "NB-1-5438",
+      "userAnswers": {
+        "28": 1
+      },
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is the numeral for \"thirty-four\"?",
+          "options": [
+            "34",
+            "35",
+            "32",
+            "33"
+          ],
+          "correctAnswer": 0,
+          "explanation": "thirty-four = 34",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 2,
+          "question": "What number comes just after 29?",
+          "options": [
+            "29",
+            "30",
+            "31",
+            "28"
+          ],
+          "correctAnswer": 1,
+          "explanation": "30",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 3,
+          "question": "Fill in the missing number: 12, 13, __, 15",
+          "options": [
+            "13",
+            "12",
+            "15",
+            "14"
+          ],
+          "correctAnswer": 3,
+          "explanation": "14 comes after 13.",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 4,
+          "question": "What is the numeral for \"nineteen\"?",
+          "options": [
+            "18",
+            "19",
+            "20",
+            "17"
+          ],
+          "correctAnswer": 1,
+          "explanation": "nineteen = 19",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 5,
+          "question": "What is the numeral for \"thirty-six\"?",
+          "options": [
+            "36",
+            "37",
+            "35",
+            "34"
+          ],
+          "correctAnswer": 0,
+          "explanation": "thirty-six = 36",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 6,
+          "question": "What is the numeral for \"forty-five\"?",
+          "options": [
+            "46",
+            "44",
+            "43",
+            "45"
+          ],
+          "correctAnswer": 3,
+          "explanation": "forty-five = 45",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 7,
+          "question": "Fill in the missing number: 18, 19, __, 21",
+          "options": [
+            "18",
+            "19",
+            "20",
+            "21"
+          ],
+          "correctAnswer": 2,
+          "explanation": "20 comes after 19.",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 8,
+          "question": "What number comes just before 42?",
+          "options": [
+            "40",
+            "42",
+            "41",
+            "39"
+          ],
+          "correctAnswer": 2,
+          "explanation": "41",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 9,
+          "question": "Fill in the missing number: 34, 35, __, 37",
+          "options": [
+            "36",
+            "35",
+            "37",
+            "34"
+          ],
+          "correctAnswer": 0,
+          "explanation": "36 comes after 35.",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 10,
+          "question": "Fill in the missing number: 33, 34, __, 36",
+          "options": [
+            "33",
+            "34",
+            "36",
+            "35"
+          ],
+          "correctAnswer": 3,
+          "explanation": "35 comes after 34.",
+          "topic": "numeracy",
+          "isCorrect": false
+        },
+        {
+          "id": 11,
+          "question": "10 + 9 = ?",
+          "options": [
+            "20",
+            "17",
+            "18",
+            "19"
+          ],
+          "correctAnswer": 3,
+          "explanation": "10 + 9 = 19",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 10,
+            "jump": 9,
+            "result": 19
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 12,
+          "question": "11 + 6 = ?",
+          "options": [
+            "17",
+            "15",
+            "18",
+            "16"
+          ],
+          "correctAnswer": 0,
+          "explanation": "11 + 6 = 17",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 11,
+            "jump": 6,
+            "result": 17
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 13,
+          "question": "33 + 5 = ?",
+          "options": [
+            "39",
+            "38",
+            "37",
+            "36"
+          ],
+          "correctAnswer": 1,
+          "explanation": "33 + 5 = 38",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 33,
+            "jump": 5,
+            "result": 38
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 14,
+          "question": "12 + 2 = ?",
+          "options": [
+            "13",
+            "12",
+            "15",
+            "14"
+          ],
+          "correctAnswer": 3,
+          "explanation": "12 + 2 = 14",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 12,
+            "jump": 2,
+            "result": 14
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 15,
+          "question": "12 + 5 = ?",
+          "options": [
+            "17",
+            "18",
+            "15",
+            "16"
+          ],
+          "correctAnswer": 0,
+          "explanation": "12 + 5 = 17",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 12,
+            "jump": 5,
+            "result": 17
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 16,
+          "question": "35 + 3 = ?",
+          "options": [
+            "38",
+            "36",
+            "37",
+            "39"
+          ],
+          "correctAnswer": 0,
+          "explanation": "35 + 3 = 38",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 35,
+            "jump": 3,
+            "result": 38
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 17,
+          "question": "13 + 21 = ?",
+          "options": [
+            "32",
+            "33",
+            "35",
+            "34"
+          ],
+          "correctAnswer": 3,
+          "explanation": "13 + 21 = 34",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 13,
+            "jump": 21,
+            "result": 34
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 18,
+          "question": "35 + 11 = ?",
+          "options": [
+            "45",
+            "47",
+            "46",
+            "44"
+          ],
+          "correctAnswer": 2,
+          "explanation": "35 + 11 = 46",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 35,
+            "jump": 11,
+            "result": 46
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 19,
+          "question": "15 + 3 = ?",
+          "options": [
+            "19",
+            "18",
+            "16",
+            "17"
+          ],
+          "correctAnswer": 1,
+          "explanation": "15 + 3 = 18",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 15,
+            "jump": 3,
+            "result": 18
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 20,
+          "question": "34 + 1 = ?",
+          "options": [
+            "33",
+            "35",
+            "34",
+            "36"
+          ],
+          "correctAnswer": 1,
+          "explanation": "34 + 1 = 35",
+          "topic": "addition",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 34,
+            "jump": 1,
+            "result": 35
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 21,
+          "question": "24 - 3 = ?",
+          "options": [
+            "20",
+            "19",
+            "21",
+            "22"
+          ],
+          "correctAnswer": 2,
+          "explanation": "24 - 3 = 21",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 24,
+            "jumpBack": 3,
+            "result": 21
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 22,
+          "question": "23 - 3 = ?",
+          "options": [
+            "18",
+            "20",
+            "19",
+            "21"
+          ],
+          "correctAnswer": 1,
+          "explanation": "23 - 3 = 20",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 23,
+            "jumpBack": 3,
+            "result": 20
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 23,
+          "question": "34 - 22 = ?",
+          "options": [
+            "11",
+            "13",
+            "12",
+            "10"
+          ],
+          "correctAnswer": 2,
+          "explanation": "34 - 22 = 12",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 34,
+            "jumpBack": 22,
+            "result": 12
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 24,
+          "question": "26 - 11 = ?",
+          "options": [
+            "13",
+            "14",
+            "16",
+            "15"
+          ],
+          "correctAnswer": 3,
+          "explanation": "26 - 11 = 15",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 26,
+            "jumpBack": 11,
+            "result": 15
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 25,
+          "question": "27 - 5 = ?",
+          "options": [
+            "20",
+            "22",
+            "23",
+            "21"
+          ],
+          "correctAnswer": 1,
+          "explanation": "27 - 5 = 22",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 27,
+            "jumpBack": 5,
+            "result": 22
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 26,
+          "question": "33 - 21 = ?",
+          "options": [
+            "11",
+            "10",
+            "12",
+            "13"
+          ],
+          "correctAnswer": 2,
+          "explanation": "33 - 21 = 12",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 33,
+            "jumpBack": 21,
+            "result": 12
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 27,
+          "question": "48 - 26 = ?",
+          "options": [
+            "20",
+            "21",
+            "23",
+            "22"
+          ],
+          "correctAnswer": 3,
+          "explanation": "48 - 26 = 22",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 48,
+            "jumpBack": 26,
+            "result": 22
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 28,
+          "question": "44 - 34 = ?",
+          "options": [
+            "8",
+            "9",
+            "11",
+            "10"
+          ],
+          "correctAnswer": 3,
+          "explanation": "44 - 34 = 10",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 44,
+            "jumpBack": 34,
+            "result": 10
+          },
+          "isCorrect": false
+        },
+        {
+          "id": 29,
+          "question": "23 - 1 = ?",
+          "options": [
+            "21",
+            "22",
+            "20",
+            "23"
+          ],
+          "correctAnswer": 1,
+          "explanation": "23 - 1 = 22",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 23,
+            "jumpBack": 1,
+            "result": 22
+          },
+          "userAnswer": 1,
+          "isCorrect": true
+        },
+        {
+          "id": 30,
+          "question": "36 - 14 = ?",
+          "options": [
+            "22",
+            "23",
+            "20",
+            "21"
+          ],
+          "correctAnswer": 0,
+          "explanation": "36 - 14 = 22",
+          "topic": "subtraction",
+          "visualType": "number-line",
+          "visualData": {
+            "start": 36,
+            "jumpBack": 14,
+            "result": 22
+          },
+          "isCorrect": false
+        }
+      ]
+    }
+  }
+]
