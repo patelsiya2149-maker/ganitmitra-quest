@@ -1,0 +1,8 @@
+{
+  "name": "GanitMitra Quest - AI Math Evaluator",
+  "description": "Interactive kid-friendly NIPUN Bharat AI Math learning, gaming, and evaluation platform for Balvatika to Standard 5 with trilingual support (English, Hindi, Gujarati) and teacher analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
